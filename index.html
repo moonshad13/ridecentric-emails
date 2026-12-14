@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>RideCentric email templates</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9edeb,#121614);--bar:light-dark(#fff,#1b211e);--ink:light-dark(#141414,#f2f5f3);--soft:light-dark(#4f5753,#a9b3ae);--line:light-dark(#d3dad6,#2e3733);--green:light-dark(#1d7a49,#5fdc9c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+header,main{max-width:1160px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+header{padding-block:clamp(28px,4vw,52px) clamp(16px,2vw,24px)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;color:var(--soft);max-width:62ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--bar);border-block:1px solid var(--line)}
+.bar>div{max-width:1160px;margin:auto;padding-inline:clamp(16px,4vw,48px);display:flex;gap:16px;align-items:center;justify-content:space-between}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:-10px}
+nav a{flex:none;display:flex;align-items:center;min-height:56px;padding:0 10px;color:var(--soft);text-decoration:none;border-block:3px solid transparent}
+nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:var(--green)}
+button b,button i{font:inherit}button{font:inherit;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+section{padding-block:clamp(32px,5vw,64px)}section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;letter-spacing:-.015em;margin:0 0 20px}
+.pair{display:grid;grid-template-columns:600fr 375fr;gap:clamp(20px,5vw,64px);align-items:start}
+figure{margin:0}figcaption{color:var(--soft);margin-bottom:10px}
+.mail{position:relative;overflow:hidden;background:var(--line)}
+.mail img{display:block;width:100%;height:100%}.mail .gif{position:absolute}
+.paused .gif{visibility:hidden}
+.switch{display:none}
+@media(max-width:640px){
+ .bar>div{display:block;padding-block:0 10px}nav{margin-inline:-10px}nav a{min-height:48px}html{scroll-padding-top:124px}
+ .tools{display:flex;gap:10px;justify-content:space-between}
+ .switch{display:flex;border:1px solid var(--line);border-radius:22px;overflow:hidden}.switch button{border:0;border-radius:0}.switch [aria-pressed=true]{background:var(--ink);color:var(--bar)}
+ .pair{display:block}figcaption{display:none}body:not(.wide) .desktop,.wide .mobile{display:none}
+ .mobile{max-width:375px;margin:auto}
+}
+@media(min-width:641px) and (max-width:820px){#play i{display:none}nav a{padding-inline:8px}}
+</style></head><body>
+<header><h1>RideCentric email templates</h1><p>Five designs for the ride confirmation email. Each one is shown full length, for desktop and for mobile.</p></header>
+<div class="bar"><div><nav aria-label="Designs"><a href="#signature-mint">Signature Mint</a><a href="#dallas-night">Dallas Night</a><a href="#boarding-pass">Boarding Pass</a><a href="#into-white">Into White</a><a href="#afterglow">Afterglow</a></nav>
+<div class="tools"><div class="switch" role="group" aria-label="Version"><button id="v-mobile" aria-pressed="true">Mobile</button><button id="v-desktop" aria-pressed="false">Desktop</button></div><button id="play" aria-label="Pause animations"><b>Pause</b><i> animations</i></button></div></div></div>
+<main>
+<section id="signature-mint"><h2>Signature Mint</h2><div class="pair"><figure class="desktop"><figcaption>Desktop</figcaption><div class="mail" style="aspect-ratio:600/4295"><img src="1-desktop.webp" alt="Signature Mint, desktop email" width="600" height="4295" loading="lazy"><img class="gif" src="1-desktop-hero.gif" alt="" style="left:0.0000%;top:1.1176%;width:100.0000%;height:11.3620%" loading="lazy"><img class="gif" src="1-desktop-footer.gif" alt="" style="left:0.0000%;top:84.7963%;width:100.0000%;height:8.9406%" loading="lazy"></div></figure><figure class="mobile"><figcaption>Mobile</figcaption><div class="mail" style="aspect-ratio:375/4361"><img src="1-mobile.webp" alt="Signature Mint, mobile email" width="375" height="4361" loading="lazy"><img class="gif" src="1-mobile-hero.gif" alt="" style="left:0.0000%;top:0.9631%;width:100.0000%;height:8.4843%" loading="lazy"><img class="gif" src="1-mobile-footer.gif" alt="" style="left:0.0000%;top:87.5029%;width:100.0000%;height:6.4664%" loading="lazy"></div></figure></div></section>
+<section id="dallas-night"><h2>Dallas Night</h2><div class="pair"><figure class="desktop"><figcaption>Desktop</figcaption><div class="mail" style="aspect-ratio:600/4489"><img src="2-desktop.webp" alt="Dallas Night, desktop email" width="600" height="4489" loading="lazy"><img class="gif" src="2-desktop-hero.gif" alt="" style="left:0.0000%;top:0.0000%;width:100.0000%;height:11.5839%" loading="lazy"><img class="gif" src="2-desktop-footer.gif" alt="" style="left:0.0000%;top:90.4656%;width:100.0000%;height:9.4453%" loading="lazy"></div></figure><figure class="mobile"><figcaption>Mobile</figcaption><div class="mail" style="aspect-ratio:375/4764"><img src="2-mobile.webp" alt="Dallas Night, mobile email" width="375" height="4764" loading="lazy"><img class="gif" src="2-mobile-hero.gif" alt="" style="left:0.0000%;top:0.0000%;width:100.0000%;height:11.7548%" loading="lazy"><img class="gif" src="2-mobile-footer.gif" alt="" style="left:0.0000%;top:91.5407%;width:100.0000%;height:8.3753%" loading="lazy"></div></figure></div></section>
+<section id="boarding-pass"><h2>Boarding Pass</h2><div class="pair"><figure class="desktop"><figcaption>Desktop</figcaption><div class="mail" style="aspect-ratio:600/4343"><img src="3-desktop.webp" alt="Boarding Pass, desktop email" width="600" height="4343" loading="lazy"><img class="gif" src="3-desktop-hero.gif" alt="" style="left:0.0000%;top:1.1052%;width:100.0000%;height:13.9995%" loading="lazy"><img class="gif" src="3-desktop-footer.gif" alt="" style="left:0.0000%;top:88.9247%;width:100.0000%;height:5.1577%;background:rgb(59,173,113)" loading="lazy"></div></figure><figure class="mobile"><figcaption>Mobile</figcaption><div class="mail" style="aspect-ratio:375/4449"><img src="3-mobile.webp" alt="Boarding Pass, mobile email" width="375" height="4449" loading="lazy"><img class="gif" src="3-mobile-hero.gif" alt="" style="left:0.0000%;top:0.9440%;width:100.0000%;height:13.8908%" loading="lazy"><img class="gif" src="3-mobile-footer.gif" alt="" style="left:0.0000%;top:90.8519%;width:100.0000%;height:3.5064%;background:rgb(59,173,113)" loading="lazy"></div></figure></div></section>
+<section id="into-white"><h2>Into White</h2><div class="pair"><figure class="desktop"><figcaption>Desktop</figcaption><div class="mail" style="aspect-ratio:600/4517"><img src="4-desktop.webp" alt="Into White, desktop email" width="600" height="4517" loading="lazy"><img class="gif" src="4-desktop-hero-photo.gif" alt="" style="left:0.0000%;top:7.0401%;width:100.0000%;height:6.6416%" loading="lazy"><img class="gif" src="4-desktop-footer.gif" alt="" style="left:0.0000%;top:92.3400%;width:100.0000%;height:7.5714%" loading="lazy"></div></figure><figure class="mobile"><figcaption>Mobile</figcaption><div class="mail" style="aspect-ratio:375/4685"><img src="4-mobile.webp" alt="Into White, mobile email" width="375" height="4685" loading="lazy"><img class="gif" src="4-mobile-hero-photo.gif" alt="" style="left:0.0000%;top:6.9157%;width:100.0000%;height:5.3362%" loading="lazy"><img class="gif" src="4-mobile-footer.gif" alt="" style="left:0.0000%;top:93.4258%;width:100.0000%;height:6.4888%" loading="lazy"></div></figure></div></section>
+<section id="afterglow"><h2>Afterglow</h2><div class="pair"><figure class="desktop"><figcaption>Desktop</figcaption><div class="mail" style="aspect-ratio:600/4039"><img src="5-desktop.webp" alt="Afterglow, desktop email" width="600" height="4039" loading="lazy"><img class="gif" src="5-desktop-hero.gif" alt="" style="left:0.0000%;top:0.0000%;width:100.0000%;height:14.9294%" loading="lazy"><img class="gif" src="5-desktop-footer.gif" alt="" style="left:0.0000%;top:90.3441%;width:100.0000%;height:9.6559%" loading="lazy"><img class="gif" src="5-desktop-footer-text.webp" alt="" style="left:0.0000%;top:90.3441%;width:100.0000%;height:9.6559%" loading="lazy"></div></figure><figure class="mobile"><figcaption>Mobile</figcaption><div class="mail" style="aspect-ratio:375/4348"><img src="5-mobile.webp" alt="Afterglow, mobile email" width="375" height="4348" loading="lazy"><img class="gif" src="5-mobile-hero.gif" alt="" style="left:0.0000%;top:0.0000%;width:100.0000%;height:17.1343%" loading="lazy"><img class="gif" src="5-mobile-footer.gif" alt="" style="left:0.0000%;top:91.9733%;width:100.0000%;height:8.0267%" loading="lazy"><img class="gif" src="5-mobile-footer-text.webp" alt="" style="left:0.0000%;top:91.9733%;width:100.0000%;height:8.0267%" loading="lazy"></div></figure></div></section>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s),links=[...document.querySelectorAll('nav a')],secs=[...document.querySelectorAll('section')];
+$('#play').onclick=()=>{const t=document.body.classList.toggle('paused')?'Play':'Pause';$('#play b').textContent=t;$('#play').setAttribute('aria-label',t+' animations')};
+const now=()=>secs.filter(s=>s.getBoundingClientRect().top<innerHeight/2).pop()||secs[0];
+let cur;
+const mark=()=>{const s=now();if(s===cur)return;cur=s;links.forEach(a=>{const on=a.hash==='#'+s.id;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on)a.parentNode.scrollTo({left:a.offsetLeft-a.parentNode.offsetLeft-40})})};
+const show=w=>{const s=now();document.body.classList.toggle('wide',w);$('#v-desktop').setAttribute('aria-pressed',w);$('#v-mobile').setAttribute('aria-pressed',!w);s.scrollIntoView({behavior:'instant'})};
+$('#v-mobile').onclick=()=>show(false);$('#v-desktop').onclick=()=>show(true);
+addEventListener('scroll',mark,{passive:true});mark();
+}
+</script></body></html>
